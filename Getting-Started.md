@@ -90,10 +90,3 @@ ORDER BY CustomerName;
 ````
 
 Click **Run query**. Results appear below the block. Supported block attributes are `connection`, `db`, `id`, `result`, `timeout`, and `maxRows`. Unknown attributes are reported in the block status. See [[SQL Support]] for details.
-
-## Debugging
-
-Turn on **Debug mode** in plugin settings, then open Developer Tools (`Ctrl`+`Shift`+`I`) and select the Console. Logs show source SQL, the MongoDB pipeline or dispatched SQL Server query, target database, timing, and returned rows.
-
-> [!WARNING]
-> Debug logs may include sensitive data. Query literals and result rows are printed to the console. Turn Debug mode off when you finish troubleshooting.

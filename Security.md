@@ -20,11 +20,9 @@ The master password is not stored. You must unlock the vault after Obsidian rest
 
 ## Query execution
 
-Queries run only after the user clicks **Run**. Writes and multiple statements are rejected. MongoDB receives a bounded aggregation pipeline; SQL Server gets a bounded `SELECT` through a server-side row cap. Timeouts are applied at the database-driver request level.
+Queries run only after the user clicks **Run**. Writes and multiple statements are rejected. MongoDB receives a bounded aggregation pipeline; SQL Server gets a bounded `SELECT` through a server-side row cap. Timeouts are applied at the database-driver request level. The plugin does not log query text, database results, or errors to the console; query failures appear in the note.
 
-## Debug logs
-
-Debug mode logs source SQL, the generated MongoDB pipeline or dispatched SQL Server statement, and query results to the Developer Tools console. Logs can include identifiers, literal values, personal data, and full result documents. Keep debug mode off during normal use and clear or avoid sharing logs that contain sensitive data.
+MongoDB's bundled driver contains optional filesystem and process-launching code for TLS certificate files, OIDC token files, and automatic client-side encryption. This plugin rejects file-backed TLS URI options and OIDC authentication, and does not enable automatic encryption. Obsidian's automated review may still flag these optional driver capabilities in the bundle.
 
 ## Scope and limitations
 

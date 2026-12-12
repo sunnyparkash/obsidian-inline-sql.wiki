@@ -2,7 +2,7 @@
 
 ## Publish a GitHub Release
 
-1. Update `manifest.json` and `release.md`; the release tag must exactly match the manifest version (for example, `0.1.3`, without a `v` prefix).
+1. Update `manifest.json` and `release.md`; the release tag must exactly match the manifest version (for example, `0.1.4`, without a `v` prefix).
 2. Commit and push the source and matching version tag.
 3. The `.github/workflows/release.yml` workflow runs the type-check and tests, builds the plugin, generates GitHub artifact attestations, and creates the release.
 4. The release contains only `main.js`, `manifest.json`, and `styles.css` when present. Do not attach ZIP archives or other unsupported files.
