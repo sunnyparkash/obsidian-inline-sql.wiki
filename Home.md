@@ -5,6 +5,7 @@ Run supported SQL queries against MongoDB and SQL Server directly from Obsidian 
 ## Documentation
 
 - [[Getting Started]] — install the plugin, configure connections, and run a query.
+- [[Use Cases]] — examples of pairing narrative notes with run-on-demand SQL.
 - [[SQL Support]] — supported syntax and database-specific behavior.
 - [[Security]] — credential handling, query safeguards, and limitations.
 - [[Publishing and Maintenance]] — build and publish releases; maintain this Wiki.
