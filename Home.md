@@ -8,6 +8,7 @@ Run supported SQL queries against MongoDB and SQL Server directly from Obsidian 
 - [[SQL Support]] — supported syntax and database-specific behavior.
 - [[Security]] — credential handling, query safeguards, and limitations.
 - [[Publishing and Maintenance]] — build and publish releases; maintain this Wiki.
+- [[Releases]] — published versions and downloads.
 
 ## At a glance
 
