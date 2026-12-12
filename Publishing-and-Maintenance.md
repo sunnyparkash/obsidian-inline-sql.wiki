@@ -4,11 +4,17 @@
 
 1. Build the plugin with `npm install` and `npm run build`.
 2. Use the generated files in `release/obsidian-sql-runner/` or the archive `release/obsidian-sql-runner.zip`.
-3. Create a GitHub Release for the version in `manifest.json`.
-4. Attach `obsidian-sql-runner.zip` as a release asset. It must contain `main.js`, `manifest.json`, and `styles.css` at the ZIP root.
+3. Create a GitHub Release whose tag exactly matches the `version` in `manifest.json` (for example, `0.1.0`, without a `v` prefix).
+4. Attach `main.js` and `manifest.json` as individual release assets. Attach `styles.css` when present. A ZIP containing these files at its root is also useful for manual installation.
 5. Update the release version and release notes whenever the manifest version changes.
 
 See [[Releases]] for published versions and their downloads.
+
+## Submit to the Obsidian Community directory
+
+The Community directory lets users find and install the plugin from within Obsidian. Before submitting, make sure the repository root contains `README.md`, `LICENSE`, and `manifest.json`. The plugin ID in `manifest.json` must be unique and must not contain `obsidian`.
+
+Sign in to [community.obsidian.md](https://community.obsidian.md) with an Obsidian account, link the GitHub account that owns this repository, then use **Add a plugin or theme**. Address any automated review feedback before publishing the directory listing. See the [official submission guide](https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin).
 
 ## Maintain this Wiki
 
