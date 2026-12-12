@@ -4,14 +4,14 @@ Install the plugin, configure a password vault and database connection, then run
 
 ## Requirements
 
-- Obsidian Desktop. Mobile is not supported.
+- Obsidian Desktop 1.16.1 or later. Mobile is not supported.
 - A MongoDB or Microsoft SQL Server instance reachable from your computer.
 - A database account with read-only access is strongly recommended.
 
 ## Install from a release
 
-1. Download the release ZIP from the [GitHub Releases page](https://github.com/sunnyparkash/obsidian-inline-sql/releases).
-2. Extract `main.js`, `manifest.json`, and `styles.css` into `<vault>/.obsidian/plugins/inline-sql/`. Create that folder if needed.
+1. From the [GitHub Releases page](https://github.com/sunnyparkash/obsidian-inline-sql/releases), download `main.js`, `manifest.json`, and `styles.css` from the latest release.
+2. Copy the three files into `<vault>/.obsidian/plugins/inline-sql/`. Create that folder if needed.
 3. In Obsidian, open **Settings → Community plugins**, refresh installed plugins if needed, and enable **Inline SQL Runner**.
 
 The plugin folder should contain:

@@ -2,11 +2,11 @@
 
 ## Publish a GitHub Release
 
-1. Build the plugin with `npm install` and `npm run build`.
-2. Use the generated files in `release/obsidian-sql-runner/` or the archive `release/obsidian-sql-runner.zip`.
-3. Create a GitHub Release whose tag exactly matches the `version` in `manifest.json` (for example, `0.1.0`, without a `v` prefix).
-4. Attach `main.js` and `manifest.json` as individual release assets. Attach `styles.css` when present. A ZIP containing these files at its root is also useful for manual installation.
-5. Update the release version and release notes whenever the manifest version changes.
+1. Update `manifest.json` and `release.md`; the release tag must exactly match the manifest version (for example, `0.1.3`, without a `v` prefix).
+2. Commit and push the source and matching version tag.
+3. The `.github/workflows/release.yml` workflow runs the type-check and tests, builds the plugin, generates GitHub artifact attestations, and creates the release.
+4. The release contains only `main.js`, `manifest.json`, and `styles.css` when present. Do not attach ZIP archives or other unsupported files.
+5. Verify the workflow succeeds and the release assets have attestations before submitting or announcing the release.
 
 See [[Releases]] for published versions and their downloads.
 
@@ -24,6 +24,7 @@ Keep the pages aligned with the implementation and `manifest.json`. In particula
 
 ## Release checklist
 
-- Confirm the release version matches `manifest.json`.
-- Confirm the ZIP opens with the three plugin files at its root.
+- Confirm the release tag matches `manifest.json`.
+- Confirm the release has only the supported individual plugin assets.
+- Confirm GitHub Actions generated artifact attestations for the release assets.
 - Review the Wiki links and ensure documentation matches the release.
