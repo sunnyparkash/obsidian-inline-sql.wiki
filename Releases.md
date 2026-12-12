@@ -1,5 +1,15 @@
 # Releases
 
+## 0.1.2 — 2026-12-12
+
+- **Type:** Patch
+- **Summary:** Rename the plugin to meet Obsidian Community directory naming requirements.
+- **GitHub release:** [Inline SQL Runner 0.1.2](https://github.com/sunnyparkash/obsidian-inline-sql/releases/tag/0.1.2)
+- **Plugin files:** [main.js](https://github.com/sunnyparkash/obsidian-inline-sql/releases/download/0.1.2/main.js) · [manifest.json](https://github.com/sunnyparkash/obsidian-inline-sql/releases/download/0.1.2/manifest.json) · [styles.css](https://github.com/sunnyparkash/obsidian-inline-sql/releases/download/0.1.2/styles.css)
+- **Manual install ZIP:** [inline-sql.zip](https://github.com/sunnyparkash/obsidian-inline-sql/releases/download/0.1.2/inline-sql.zip)
+
+This release renames the plugin to `Inline SQL Runner` to comply with directory naming requirements. See [[Getting Started]] for installation.
+
 ## 0.1.1 — 2026-12-12
 
 - **Type:** Patch

@@ -12,7 +12,7 @@ Install the plugin, configure a password vault and database connection, then run
 
 1. Download the release ZIP from the [GitHub Releases page](https://github.com/sunnyparkash/obsidian-inline-sql/releases).
 2. Extract `main.js`, `manifest.json`, and `styles.css` into `<vault>/.obsidian/plugins/inline-sql/`. Create that folder if needed.
-3. In Obsidian, open **Settings → Community plugins**, refresh installed plugins if needed, and enable **Obsidian SQL Runner**.
+3. In Obsidian, open **Settings → Community plugins**, refresh installed plugins if needed, and enable **Inline SQL Runner**.
 
 The plugin folder should contain:
 

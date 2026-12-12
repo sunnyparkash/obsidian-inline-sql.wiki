@@ -1,4 +1,4 @@
-# Obsidian SQL Runner
+# Inline SQL Runner
 
 Run supported SQL queries against MongoDB and SQL Server directly from Obsidian Markdown blocks. MongoDB queries compile to aggregation pipelines; SQL Server queries run as native T-SQL. Queries run only after you click the block's Run button.
 
